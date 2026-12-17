@@ -26,9 +26,10 @@
 <meta name="twitter:image" content="https://jaffinshaikh.me/assets/img/brand/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/editorial.css">
+<link rel="stylesheet" href="assets/css/monograph.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Jaffin Shaikh","url":"https://jaffinshaikh.me/",
 "jobTitle":"Digital Marketing Executive","worksFor":{"@type":"Organization","name":"Plus 91 Design"},
@@ -38,7 +39,7 @@
 "sameAs":["https://www.linkedin.com/in/jaffin-shaikh/"]}
 </script>
 </head>
-<body>
+<body class="mg">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -62,27 +63,20 @@
 </header>
 <main id="main">
 
-<section class="e-hero" aria-labelledby="hero-title">
-  <div class="ink-field" aria-hidden="true"></div>
-  <div class="wrap stage">
-    <div class="copy">
-      <h1 id="hero-title">I think in systems. <span class="l2">I create with purpose.</span></h1>
-      <div class="sub"><span class="rule" aria-hidden="true"></span><div>
-        <p>Building meaningful digital experiences through marketing, visual communication and intelligent workflows.</p>
-        <p>I'm Jaffin, Digital Marketing Executive at Plus 91 Design, an exhibition design studio in Navi Mumbai. Open to new roles.</p>
-      </div></div>
-      <div class="btns"><a class="btn" href="#work">See the work <span class="arr" aria-hidden="true">↓</span></a><a class="btn ghost" href="contact.html">Get in touch</a></div>
+<section class="mg-hero" aria-labelledby="hero-title">
+  <div class="mg-hero-text">
+    <h1 id="hero-title">I think in systems. <span class="l2">I create with purpose.</span></h1>
+    <div class="mg-hero-sub">
+      <p>Building meaningful digital experiences through marketing, visual communication and intelligent workflows.</p>
+      <p>I'm Jaffin, Digital Marketing Executive at Plus 91 Design, an exhibition design studio in Navi Mumbai. Open to new roles.</p>
     </div>
-    <div class="visual">
-      <span class="disc" aria-hidden="true"></span>
-      <div class="photo portrait"><img src="assets/img/field/observing-tkc-bematrix-1200.jpg" width="1200" height="1600" alt="Jaffin, seen from behind, photographing a lightbox display with a phone at the beMatrix Academy in Mumbai" fetchpriority="high" decoding="async"></div>
-      <a class="preview p1" href="ai-workflows.html"><img src="assets/img/workflow/kset-dashboard-800.webp" srcset="assets/img/workflow/kset-dashboard-800.webp 800w, assets/img/workflow/kset-dashboard-1600.webp 1600w" sizes="(max-width: 980px) 60vw, 380px" width="1600" height="777" alt="K Set pipeline dashboard"><span class="cap"><b>AI workflow</b><span>K Set pipeline →</span></span></a>
-      <a class="preview p2" href="seo-case-study.html"><img src="assets/img/seo/traffic-trend-800.webp" srcset="assets/img/seo/traffic-trend-800.webp 800w, assets/img/seo/traffic-trend-1365.webp 1365w" sizes="300px" width="1365" height="497" alt="Semrush organic traffic chart"><span class="cap"><b>SEO</b><span>Semrush evidence →</span></span></a>
-    </div>
+    <div class="btns"><a class="btn" href="#work">See the work <span class="arr" aria-hidden="true">↓</span></a><a class="btn ghost" href="contact.html">Get in touch</a></div>
+    <p class="mg-hero-cap">At beMatrix's first Academy in India, held in Mumbai with The Kanodia Company: observing and documenting. The display is the exhibitor's work.</p>
   </div>
+  <figure class="mg-hero-photo"><img src="assets/img/field/observing-tkc-bematrix-1200.jpg" width="1200" height="1600" alt="Jaffin, seen from behind, photographing a lightbox display with a phone at the beMatrix Academy in Mumbai" fetchpriority="high" decoding="async"></figure>
 </section>
 
-<section class="section" id="work" aria-labelledby="work-title" style="padding-top:clamp(40px,6vw,80px)">
+<section class="section" id="work" aria-labelledby="work-title">
   <div class="wrap">
     <div class="sec-head"><span class="label">Selected work</span><h2 id="work-title">Real work, the evidence behind it, and what I notice along the way.</h2></div>
     <div class="filters" role="group" aria-label="Filter work" data-filter-for="work-list">
@@ -144,19 +138,19 @@
   </div>
 </section>
 
-<section class="section fn-teaser" aria-labelledby="fn-title">
+<section class="section mg-fn" aria-labelledby="fn-title">
   <div class="wrap grid">
-    <div class="photo"><img src="assets/img/field/lit-display-frame-800.webp" srcset="assets/img/field/lit-display-frame-800.webp 800w, assets/img/field/lit-display-frame-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 58vw" width="1600" height="2134" alt="An illuminated display frame in front of lightbox walls at the beMatrix Academy in Mumbai" loading="lazy" decoding="async"></div>
-    <div class="text">
-      <span class="label">Field notes</span>
-      <h2 id="fn-title">Looking beyond the screen.</h2>
+    <span class="label">Field notes</span>
+    <h2 id="fn-title">Looking beyond the screen.</h2>
+    <div class="fn-body">
       <p>I work in digital marketing, but my curiosity extends beyond the screen. Exhibitions and workshops show me how brands connect with people in real spaces.</p>
       <a class="btn" href="field-notes.html">Read field notes <span class="arr" aria-hidden="true">→</span></a>
     </div>
+    <figure><img src="assets/img/field/modular-frames-panels-800.webp" srcset="assets/img/field/modular-frames-panels-800.webp 800w, assets/img/field/modular-frames-panels-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" width="1600" height="2134" alt="Free-standing modular aluminium frames fitted with wood-finish and plain panels" loading="lazy" decoding="async"><figcaption>Modular frames with panel finishes, on show at the beMatrix Academy in Mumbai.</figcaption></figure>
   </div>
 </section>
 
-<section class="section on-ink cta" aria-labelledby="cta-title">
+<section class="section cta" aria-labelledby="cta-title">
   <div class="wrap grid">
     <div class="cta-text"><h2 id="cta-title">Have a role or a project in mind?</h2></div>
     <div class="cta-side">

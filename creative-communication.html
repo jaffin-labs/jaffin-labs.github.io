@@ -26,11 +26,12 @@
 <meta name="twitter:image" content="https://jaffinshaikh.me/assets/img/brand/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/editorial.css">
+<link rel="stylesheet" href="assets/css/monograph.css">
 </head>
-<body>
+<body class="mg">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -69,52 +70,28 @@
   </div>
 </section>
 
-<section class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="note" style="margin-top:0;max-width:880px">
-      <span class="label">Who made what</span>
-      I don't draw the stands or hand-design the posts in Photoshop or Illustrator. The posts are built with Claude Code from my briefs, on a visual system I set up for the brand; booth renders come from the Plus 91 studio. My part is the direction, the brief, the review and the approval. The founder gives final approval before anything is posted.
-    </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="c1">
-  <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Process</span><span class="num">01</span></div></div>
-      <div class="body">
-        <h2 id="c1">From idea to approved post.</h2>
-        <div class="prose"><p>Every post goes through the same steps, three times a week, so the feed stays consistent even when deadlines are tight.</p></div>
-        <ol class="steps" role="list">
-          <li><h4>Plan</h4><p>Topic, colour slot and call to action, in the Social Creative Plan.</p></li>
-          <li><h4>Captions</h4><p>Three files per post: Instagram, LinkedIn and alt text.</p></li>
-          <li><h4>Design</h4><p>Built at 1080 × 1350 and exported at 2× with Claude Code, on the brand's visual system.</p></li>
-          <li><h4>Review</h4><p>My design-review skill lists every problem; I decide what changes.</p></li>
-          <li><h4>Approval</h4><p>A short email to the founder, naming each image.</p></li>
-          <li><h4>Schedule &amp; learn</h4><p>Scheduled, pushed in the first hour, results logged seven days later.</p></li>
-        </ol>
-      </div>
-    </div>
+<section class="section" style="padding-top:0" aria-label="Who made what">
+  <div class="wrap mg-note">
+    <span class="label">Who made what</span>
+    <p>I don't draw the stands or hand-design the posts in Photoshop or Illustrator. The posts are built with Claude Code from my briefs, on a visual system I set up for the brand; booth renders come from the Plus 91 studio. My part is the direction, the brief, the review and the approval. The founder gives final approval before anything is posted.</p>
   </div>
 </section>
 
 <section class="section" aria-labelledby="c2">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Selected creatives</span><span class="num">02</span></div></div>
-      <div class="body">
-        <h2 id="c2">An archive of the feed, at real proportions.</h2>
-        <div class="prose"><p>A shortlist from Plus 91 Design's Instagram and LinkedIn. Open any piece to see its platform, format, objective and my part in it.</p></div>
-      </div>
+    <div class="mg-head">
+      <span class="label">Selected creatives</span>
+      <h2 id="c2">An archive of the feed, at real proportions.</h2>
+      <p>A shortlist from Plus 91 Design's Instagram and LinkedIn. Open any piece to see its platform, format, objective and my part in it.</p>
     </div>
-    <div class="filters" role="group" aria-label="Filter creatives by platform" data-filter-for="gallery" style="margin-top:40px">
+    <div class="filters" role="group" aria-label="Filter creatives by platform" data-filter-for="gallery">
       <button type="button" data-filter="all" aria-pressed="true">All</button>
       <button type="button" data-filter="instagram" aria-pressed="false">Instagram</button>
       <button type="button" data-filter="linkedin" aria-pressed="false">LinkedIn</button>
       <button type="button" data-filter="reels" aria-pressed="false">Reels</button>
       <span class="filter-count label" aria-live="polite"></span>
     </div>
-    <div class="masonry" id="gallery">
+    <div class="masonry mg-feed" id="gallery">
       <figure class="m-item" data-cat="instagram linkedin">
         <button type="button" data-title="Designed to be walked into" data-platform="Instagram and LinkedIn" data-format="Post 17 · single image · 4:5" data-objective="Explain one idea with a diagram: a floor plan with four numbered pins that match four numbered captions." data-role="Directed, briefed, reviewed through six saved versions, approved" data-review="Checked with my plus91-design-review checklist; the founder gives final approval before posting" data-made="Built with Claude Code under my direction" data-full="assets/img/creative/post-17-walked-into-1600.webp">
           <div class="m-media"><img src="assets/img/creative/post-17-walked-into-800.webp" srcset="assets/img/creative/post-17-walked-into-800.webp 800w" sizes="(max-width: 760px) 50vw, 400px" width="800" height="1000" alt="Designed to be walked into: Instagram and LinkedIn creative for Plus 91 Design" loading="lazy" decoding="async"></div>
@@ -154,14 +131,28 @@
   </div>
 </section>
 
-<section class="section on-ink" aria-labelledby="c4">
+<section class="section on-ink mg-rev" aria-labelledby="c4">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Quality control</span><span class="num">03</span></div></div>
-      <div class="body">
-        <h2 id="c4">Consistency is checked, not hoped for.</h2>
-        <div class="prose"><p>Every post is checked at full size, slide by slide, with a design-review skill I wrote. It lists the problems first, with where and why; if a design fails on more than two points, it isn't ready.</p></div>
-        <ul class="checks" role="list">
+    <div class="mg-head">
+      <span class="label">Quality control</span>
+      <h2 id="c4">Consistency is checked, not hoped for.</h2>
+      <p>Every post is checked at full size, slide by slide, with a design-review skill I wrote. It lists the problems first, with where and why; if a design fails on more than two points, it isn't ready.</p>
+    </div>
+    <div class="mg-rev-board">
+      <div class="mg-rev-steps">
+        <figure><img src="assets/img/creative/revisions/post-17-v0-480.webp" width="480" height="600" alt="Post 17, saved version v0" loading="lazy"><figcaption><span>v0</span></figcaption></figure>
+        <figure><img src="assets/img/creative/revisions/post-17-v1-480.webp" width="480" height="600" alt="Post 17, saved version v1" loading="lazy"><figcaption><span>v1</span></figcaption></figure>
+        <figure><img src="assets/img/creative/revisions/post-17-v2-480.webp" width="480" height="600" alt="Post 17, saved version v2" loading="lazy"><figcaption><span>v2</span></figcaption></figure>
+        <figure><img src="assets/img/creative/revisions/post-17-v3-480.webp" width="480" height="600" alt="Post 17, saved version v3" loading="lazy"><figcaption><span>v3</span></figcaption></figure>
+        <figure><img src="assets/img/creative/revisions/post-17-v5-480.webp" width="480" height="600" alt="Post 17, saved version v5" loading="lazy"><figcaption><span>v5</span></figcaption></figure>
+        <figure><img src="assets/img/creative/revisions/post-17-v6-480.webp" width="480" height="600" alt="Post 17, saved version v6" loading="lazy"><figcaption><span>v6</span></figcaption></figure>
+      </div>
+      <figure class="final"><img src="assets/img/creative/post-17-walked-into-800.webp" srcset="assets/img/creative/post-17-walked-into-800.webp 800w, assets/img/creative/post-17-walked-into-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" width="800" height="1000" alt="Post 17, approved final" loading="lazy"><figcaption><span><b>Final</b> · approved</span><span>Post 17 · 4:5</span></figcaption></figure>
+    </div>
+    <div class="mg-rev-notes">
+      <h3>Post 17, from first version to approval</h3>
+      <p class="muted">Six saved versions before the final. Each round fixed what the review found.</p>
+      <ul class="checks" role="list">
           <li>Overlaps and collisions</li>
           <li>Size and spacing</li>
           <li>Drawing quality</li>
@@ -169,11 +160,25 @@
           <li>Content: spelling, facts, no client names</li>
           <li>Nothing is filed as final until I say OK</li>
         </ul>
-        <h3 style="margin-top:56px">Post 17, from first version to approval</h3>
-        <p class="muted" style="margin-top:8px;max-width:60ch">Six saved versions before the final. Each round fixed what the review found.</p>
-        <div class="revs" role="list"><figure><img src="assets/img/creative/revisions/post-17-v0-480.webp" width="480" height="600" alt="Post 17, saved version v0" loading="lazy"><figcaption>v0</figcaption></figure><figure><img src="assets/img/creative/revisions/post-17-v1-480.webp" width="480" height="600" alt="Post 17, saved version v1" loading="lazy"><figcaption>v1</figcaption></figure><figure><img src="assets/img/creative/revisions/post-17-v2-480.webp" width="480" height="600" alt="Post 17, saved version v2" loading="lazy"><figcaption>v2</figcaption></figure><figure><img src="assets/img/creative/revisions/post-17-v3-480.webp" width="480" height="600" alt="Post 17, saved version v3" loading="lazy"><figcaption>v3</figcaption></figure><figure><img src="assets/img/creative/revisions/post-17-v5-480.webp" width="480" height="600" alt="Post 17, saved version v5" loading="lazy"><figcaption>v5</figcaption></figure><figure><img src="assets/img/creative/revisions/post-17-v6-480.webp" width="480" height="600" alt="Post 17, saved version v6" loading="lazy"><figcaption>v6</figcaption></figure><figure class="final"><img src="assets/img/creative/post-17-walked-into-800.webp" width="800" height="1000" alt="Post 17, approved final" loading="lazy"><figcaption>Final</figcaption></figure></div>
-      </div>
     </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="c1">
+  <div class="wrap">
+    <div class="mg-head">
+      <span class="label">Process</span>
+      <h2 id="c1">From idea to approved post.</h2>
+      <p>Every post goes through the same steps, three times a week, so the feed stays consistent even when deadlines are tight.</p>
+    </div>
+    <ol class="mg-steps" role="list">
+      <li><h4>Plan</h4><p>Topic, colour slot and call to action, in the Social Creative Plan.</p></li>
+      <li><h4>Captions</h4><p>Three files per post: Instagram, LinkedIn and alt text.</p></li>
+      <li><h4>Design</h4><p>Built at 1080 × 1350 and exported at 2× with Claude Code, on the brand's visual system.</p></li>
+      <li><h4>Review</h4><p>My design-review skill lists every problem; I decide what changes.</p></li>
+      <li><h4>Approval</h4><p>A short email to the founder, naming each image.</p></li>
+      <li><h4>Schedule &amp; learn</h4><p>Scheduled, pushed in the first hour, results logged seven days later.</p></li>
+    </ol>
   </div>
 </section>
 

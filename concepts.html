@@ -26,11 +26,12 @@
 <meta name="twitter:image" content="https://jaffinshaikh.me/assets/img/brand/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400&family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400&family=DM+Serif+Display&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/editorial.css">
+<link rel="stylesheet" href="assets/css/monograph.css">
 </head>
-<body>
+<body class="mg">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -54,7 +55,7 @@
 </header>
 <main id="main">
 
-<section class="page-hero" aria-labelledby="t">
+<section class="page-hero ph-row" aria-labelledby="t">
   <div class="wrap grid">
     <h1 id="t">Concept projects.</h1>
     <p class="intro lede">Self-initiated work outside my job, to practise communication in new industries and formats. Everything on this page is an independent concept.</p>
@@ -69,11 +70,9 @@
 </section>
 
 <section class="section" style="padding-top:0">
-  <div class="wrap">
-    <div class="note" style="margin-top:0;max-width:880px">
-      <span class="label">Independent concept · who made what</span>
-      This campaign was written with the pharmaceutical sector, and Cosette Pharmaceuticals in particular, in mind. It was not commissioned, reviewed, approved or used by Cosette Pharmaceuticals, and it uses no Cosette logo, brand assets or product names. I wrote the brief and the message, set the design rules and directed every revision. The visual was produced with AI assistance (Claude, in HTML and CSS) under that direction. I did not hand-design it in Photoshop or Illustrator.
-    </div>
+  <div class="wrap mg-note">
+    <span class="label">Independent concept · who made what</span>
+    <p>This campaign was written with the pharmaceutical sector, and Cosette Pharmaceuticals in particular, in mind. It was not commissioned, reviewed, approved or used by Cosette Pharmaceuticals, and it uses no Cosette logo, brand assets or product names. I wrote the brief and the message, set the design rules and directed every revision. The visual was produced with AI assistance (Claude, in HTML and CSS) under that direction. I did not hand-design it in Photoshop or Illustrator.</p>
   </div>
 </section>
 
@@ -103,10 +102,10 @@
 
 <section class="section on-ink" aria-labelledby="c2">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Visual system</span><span class="num">02</span></div></div>
-      <div class="body">
-        <h2 id="c2">One motif, two typefaces, four colours.</h2>
+    <div class="mg-sec mg-wide">
+      <div class="mg-sec-h"><span class="label">Visual system</span>
+        <h2 id="c2">One motif, two typefaces, four colours.</h2></div>
+      <div class="mg-sec-b">
         <div class="prose"><p>A circle split into two parts carries the idea. One half is the prescription; the other is everything around it. The rest of the system stays quiet so that the shape and the message do the work.</p></div>
         <ul class="cx-swatches" role="list">
           <li><span style="background:#F5F1E8"></span><b>Paper</b><code>#F5F1E8</code><small>Background</small></li>
@@ -131,10 +130,10 @@
 
 <section class="section" aria-labelledby="c3">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Design decisions</span><span class="num">03</span></div></div>
-      <div class="body">
-        <h2 id="c3">Why it looks the way it does.</h2>
+    <div class="mg-sec mg-split">
+      <div class="mg-sec-h"><span class="label">Design decisions</span>
+        <h2 id="c3">Why it looks the way it does.</h2></div>
+      <div class="mg-sec-b">
         <ol class="steps" role="list">
           <li><h4>A second half, not a missing one</h4><p>The coral half stands for support, communication and circumstances, not a patient's failure. WHO's own 2003 release says patients are too often blamed.</p></li>
           <li><h4>A gap, so it isn't a pie chart</h4><p>Next to "50%", a solid split circle reads like a chart of the statistic. A thin gap makes it two parts that fit together, and a note says the equal split is illustrative, not WHO data.</p></li>
@@ -150,10 +149,10 @@
 
 <section class="section" aria-labelledby="c4">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Sources and status</span><span class="num">04</span></div></div>
-      <div class="body">
-        <h2 id="c4">Where the evidence comes from.</h2>
+    <div class="mg-sec mg-essay">
+      <div class="mg-sec-h"><span class="label">Sources and status</span>
+        <h2 id="c4">Where the evidence comes from.</h2></div>
+      <div class="mg-sec-b">
         <ol class="cx-sources" role="list">
           <li>World Health Organization (2003). <cite>Adherence to Long-Term Therapies: Evidence for Action</cite>. Geneva: WHO.</li>
           <li>World Health Organization (1 July 2003). <a class="link" href="https://www.who.int/news/item/01-07-2003-failure-to-take-prescribed-medicine-for-chronic-diseases-is-a-massive-world-wide-problem" target="_blank" rel="noopener">Failure to take prescribed medicine for chronic diseases is a massive, world-wide problem ↗</a>. The release reports that in developed countries, adherence among patients with chronic diseases "averages only 50%", based on reviews summarised in the report.</li>

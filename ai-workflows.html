@@ -26,11 +26,12 @@
 <meta name="twitter:image" content="https://jaffinshaikh.me/assets/img/brand/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/editorial.css">
+<link rel="stylesheet" href="assets/css/monograph.css">
 </head>
-<body>
+<body class="mg">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -54,7 +55,7 @@
 </header>
 <main id="main">
 
-<section class="page-hero" aria-labelledby="t">
+<section class="page-hero ph-row" aria-labelledby="t">
   <div class="wrap grid">
     <p class="crumb label"><a href="index.html">Home</a> / 03 — AI &amp; Workflow Automation</p>
     <h1 id="t">Systems that keep marketing work consistent.</h1>
@@ -71,10 +72,10 @@
 
 <section class="section on-paper" aria-labelledby="c1">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">The workflow</span><span class="num">01</span></div></div>
-      <div class="body">
-        <h2 id="c1">Automation does the repetitive work. People make the calls.</h2>
+    <div class="mg-sec mg-wide">
+      <div class="mg-sec-h"><span class="label">The workflow</span>
+        <h2 id="c1">Automation does the repetitive work. People make the calls.</h2></div>
+      <div class="mg-sec-b">
         <div class="prose"><p>These are screenshots of dashboards I built and use every week (live Claude artifacts, not products). Repeatable steps run through skills and scripts; every decision about quality and publishing stays with a person.</p></div>
       </div>
     </div>
@@ -105,7 +106,7 @@
         <div class="flow-scroll"><svg class="flow" id="flow" data-play="sets skills scripts review approval publish live dash inbox triage myreview dash" viewBox="0 -10 1100 460" role="group" aria-labelledby="fl-t"><title id="fl-t">My marketing workflow. Select a step to read what it does.</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b9b6ae"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#FF7139"/></marker></defs><text class="lane" x="20" y="38">PIPELINE</text><text class="lane" x="20" y="198">PUBLISH &amp; TRACK</text><text class="lane" x="20" y="358">SCHEDULED INBOX TRIAGE</text><path class="edge" data-from="sets" data-to="skills" d="M200 85 H236" marker-end="url(#ah)"/><path class="edge" data-from="skills" data-to="scripts" d="M420 85 H456" marker-end="url(#ah)"/><path class="edge" data-from="scripts" data-to="review" d="M640 85 H676" marker-end="url(#ah)"/><path class="edge" data-from="review" data-to="approval" d="M860 85 H896" marker-end="url(#ah)"/><path class="edge" data-from="approval" data-to="publish" d="M990 120 V206" marker-end="url(#ah)"/><path class="edge" data-from="publish" data-to="live" d="M900 245 H864" marker-end="url(#ah)"/><path class="edge" data-from="live" data-to="dash" d="M680 245 H644" marker-end="url(#ah)"/><path class="edge" data-from="inbox" data-to="triage" d="M200 405 H236" marker-end="url(#ah)"/><path class="edge" data-from="triage" data-to="myreview" d="M420 405 H456" marker-end="url(#ah)"/><path class="edge" data-from="myreview" data-to="dash" d="M550 370 V284" marker-end="url(#ah)"/><path class="edge back" data-from="review" data-to="skills" d="M770 50 C770 12, 330 12, 330 46" marker-end="url(#ahb)"/><text class="s" x="550" y="10" text-anchor="middle" style="fill:#FF7139">send back · fix · rerun</text><g class="node " id="step-sets" data-step="sets" tabindex="0" role="button" aria-label="Design sets: Design sets arrive from the studio and outside designers, with the PE Web sheet and the founder's comments." data-title="Design sets" data-desc="Design sets arrive from the studio and outside designers, with the PE Web sheet and the founder's comments."><rect x="20" y="50" width="180" height="70"/><text class="t" x="36" y="81">Design sets</text><text class="s" x="36" y="102">input</text></g><g class="node ai" id="step-skills" data-step="skills" tabindex="0" role="button" aria-label="Claude skills ×3: Three Claude skills hold the rules: design review for social posts, and the K-set and PED-set procedures for catalogue pages." data-title="Claude skills ×3" data-desc="Three Claude skills hold the rules: design review for social posts, and the K-set and PED-set procedures for catalogue pages."><rect x="240" y="50" width="180" height="70"/><text class="t" x="256" y="81">Claude skills ×3</text><text class="s" x="256" y="102">processing</text></g><g class="node ai" id="step-scripts" data-step="scripts" tabindex="0" role="button" aria-label="Scripts ×7: Seven Python scripts scaffold sets, build WebP images, make contact sheets and run the checks. A failed check stops the next step." data-title="Scripts ×7" data-desc="Seven Python scripts scaffold sets, build WebP images, make contact sheets and run the checks. A failed check stops the next step."><rect x="460" y="50" width="180" height="70"/><text class="t" x="476" y="81">Scripts ×7</text><text class="s" x="476" y="102">automated checks</text></g><g class="node human" id="step-review" data-step="review" tabindex="0" role="button" aria-label="Review and QC: I review every result. Angle order is checked by eye on contact sheets. Anything off is sent back, fixed and run again." data-title="Review and QC" data-desc="I review every result. Angle order is checked by eye on contact sheets. Anything off is sent back, fixed and run again."><rect x="680" y="50" width="180" height="70"/><text class="t" x="696" y="81">Review &amp; QC</text><text class="s" x="696" y="102">human review</text></g><g class="node human" id="step-approval" data-step="approval" tabindex="0" role="button" aria-label="Approval: I approve, and the founder approves content and branding. Nothing posts or publishes by itself." data-title="Approval" data-desc="I approve, and the founder approves content and branding. Nothing posts or publishes by itself."><rect x="900" y="50" width="180" height="70"/><text class="t" x="916" y="81">Approval</text><text class="s" x="916" y="102">human approval</text></g><g class="node " id="step-publish" data-step="publish" tabindex="0" role="button" aria-label="Publish: I upload approved pages to WordPress and schedule approved posts, by hand." data-title="Publish" data-desc="I upload approved pages to WordPress and schedule approved posts, by hand."><rect x="900" y="210" width="180" height="70"/><text class="t" x="916" y="241">Publish</text><text class="s" x="916" y="262">publishing</text></g><g class="node human" id="step-live" data-step="live" tabindex="0" role="button" aria-label="Live-page check: After upload: every design has a row, codes match the register and every URL returns 200." data-title="Live-page check" data-desc="After upload: every design has a row, codes match the register and every URL returns 200."><rect x="680" y="210" width="180" height="70"/><text class="t" x="696" y="241">Live-page check</text><text class="s" x="696" y="262">monitoring</text></g><g class="node out" id="step-dash" data-step="dash" tabindex="0" role="button" aria-label="Dashboard: Dashboards show progress, what is waiting on the founder, and what is next." data-title="Dashboard" data-desc="Dashboards show progress, what is waiting on the founder, and what is next."><rect x="460" y="210" width="180" height="70"/><text class="t" x="476" y="241">Dashboard</text><text class="s" x="476" y="262">monitoring + tasks</text></g><g class="node " id="step-inbox" data-step="inbox" tabindex="0" role="button" aria-label="Inbox: New email in the work inbox." data-title="Inbox" data-desc="New email in the work inbox."><rect x="20" y="370" width="180" height="70"/><text class="t" x="36" y="401">Inbox</text><text class="s" x="36" y="422">incoming email</text></g><g class="node ai" id="step-triage" data-step="triage" tabindex="0" role="button" aria-label="Scheduled triage: Runs Monday to Friday at 11:29 IST. Sorts new email by urgency and drafts short replies. It never sends." data-title="Scheduled triage" data-desc="Runs Monday to Friday at 11:29 IST. Sorts new email by urgency and drafts short replies. It never sends."><rect x="240" y="370" width="180" height="70"/><text class="t" x="256" y="401">Scheduled triage</text><text class="s" x="256" y="422">runs on a schedule</text></g><g class="node human" id="step-myreview" data-step="myreview" tabindex="0" role="button" aria-label="My review: I read the summary, edit or discard the drafts, and send what I choose." data-title="My review" data-desc="I read the summary, edit or discard the drafts, and send what I choose."><rect x="460" y="370" width="180" height="70"/><text class="t" x="476" y="401">My review</text><text class="s" x="476" y="422">decide + act</text></g></svg></div>
         <div class="flow-detail" id="flow-detail" aria-live="polite"><span class="label">Step</span><h3>Select a step</h3><p>Click, tap or tab to any box to see what happens there.</p></div>
         <div class="flow-legend" aria-hidden="true">
-          <span><i style="border:1.5px solid #A78BFA"></i>Claude / automation</span>
+          <span><i style="border:1.5px solid #B9B6AE"></i>Claude / automation</span>
           <span><i style="background:#FF7139"></i>Human checkpoint</span>
           <span><i style="background:#2a2d3a;border:1px solid #3a3d4a"></i>Input / step</span>
           <span><i style="background:#F5F1E8"></i>Output</span>
@@ -118,10 +119,10 @@
 
 <section class="section" aria-labelledby="c2">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Components</span><span class="num">02</span></div></div>
-      <div class="body">
-        <h2 id="c2">Three skills, seven scripts.</h2>
+    <div class="mg-sec mg-split">
+      <div class="mg-sec-h"><span class="label">Components</span>
+        <h2 id="c2">Three skills, seven scripts.</h2></div>
+      <div class="mg-sec-b">
         <div class="prose"><p>Each skill turns a written procedure into something Claude follows the same way every time. The scripts do the checking that a tired person would skip.</p></div>
         <dl class="kit">
           <div><dt>plus91-design-review</dt><dd>Acts as a strict art director on each social post: a numbered problem list, then one fix prompt. Files nothing until I say OK.</dd><span class="when">Skill · updated 20 Oct 2026</span></div>
@@ -152,10 +153,10 @@
 
 <section class="section on-paper" aria-labelledby="c3">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">Quality control</span><span class="num">03</span></div></div>
-      <div class="body">
-        <h2 id="c3">Human approval checkpoints.</h2>
+    <div class="mg-sec mg-band">
+      <div class="mg-sec-h"><span class="label">Quality control</span>
+        <h2 id="c3">Human approval checkpoints.</h2></div>
+      <div class="mg-sec-b">
         <ol class="steps" role="list">
           <li><h4>On arrival</h4><p>Count the designs, confirm the image count and the elevation and plan slots, before anything is touched.</p></li>
           <li><h4>After each stage</h4><p>Script gates must pass. Angles are checked by eye and the reason for every placement is written down.</p></li>
@@ -170,10 +171,10 @@
 
 <section class="section" aria-labelledby="c5">
   <div class="wrap">
-    <div class="chapter">
-      <div class="side"><div class="sticky"><span class="label">My role</span><span class="num">04</span></div></div>
-      <div class="body">
-        <h2 id="c5">I build it, and I keep it working.</h2>
+    <div class="mg-sec mg-essay">
+      <div class="mg-sec-h"><span class="label">My role</span>
+        <h2 id="c5">I build it, and I keep it working.</h2></div>
+      <div class="mg-sec-b">
         <ol class="steps" role="list">
           <li><h4>Map</h4><p>Write down the manual process step by step, including the mistakes that keep happening.</p></li>
           <li><h4>Write the rules</h4><p>Turn review feedback into clear written standards.</p></li>
