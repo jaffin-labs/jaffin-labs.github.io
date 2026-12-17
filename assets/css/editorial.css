@@ -131,6 +131,10 @@ a.preview:hover { box-shadow: var(--shadow-3); }
 .note-feature.b .media { grid-column: 1 / span 8; position: relative; }
 .note-feature.b .media .photo { aspect-ratio: 4 / 5; box-shadow: var(--shadow-2); }
 .note-feature.b .panel { grid-column: 8 / -1; align-self: end; position: relative; z-index: 2; background: var(--ivory); padding: clamp(24px, 3vw, 40px); box-shadow: var(--shadow-1); margin-bottom: 48px; margin-left: calc(var(--gap) * -2); }
+.note-feature.b .media .photo.native { aspect-ratio: auto; } /* group photo keeps its own 4:3 so no one is cropped out */
+.fn-strip { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: clamp(40px, 5vw, 72px); }
+.fn-strip figure { margin: 0; }
+.fn-strip .photo { aspect-ratio: 4 / 5; box-shadow: var(--shadow-1); }
 .note-feature.b .panel h2 { font-size: clamp(36px, 4vw, 60px); margin-bottom: 18px; }
 .linkcard { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 22px 24px; background: var(--ink); color: var(--ivory); text-decoration: none; box-shadow: var(--shadow-2); transition: transform .3s, box-shadow .3s; }
 .linkcard:hover { transform: translateY(-3px); box-shadow: var(--shadow-3); }
@@ -147,6 +151,8 @@ a.preview:hover { box-shadow: var(--shadow-3); }
   /* the panel overlaps the photo's bottom edge here, so the caption moves above the photo */
   .note-feature.b .media { display: flex; flex-direction: column-reverse; }
   .note-feature.b .media .photo-credit { margin: 0 0 10px; }
+  .fn-strip { grid-template-columns: 1fr 1fr; }
+  .fn-strip figure:first-child { grid-column: 1 / -1; }
 }
 
 /* ---------- About ---------- */
