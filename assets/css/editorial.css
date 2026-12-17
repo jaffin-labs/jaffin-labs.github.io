@@ -144,6 +144,9 @@ a.preview:hover { box-shadow: var(--shadow-3); }
   .note-feature.a h2, .note-feature.a .body, .note-feature.a .media, .note-feature.b .media, .note-feature.b .panel { grid-column: 1 / -1; }
   .note-feature.a .body { margin-top: 24px; }
   .note-feature.b .panel { margin: -60px 16px 0; }
+  /* the panel overlaps the photo's bottom edge here, so the caption moves above the photo */
+  .note-feature.b .media { display: flex; flex-direction: column-reverse; }
+  .note-feature.b .media .photo-credit { margin: 0 0 10px; }
 }
 
 /* ---------- About ---------- */
