@@ -1,0 +1,169 @@
+/* ==========================================================================
+   Graphic Concepts page (V2.5). Loaded only by concepts.html.
+   The page keeps the dark Bold shell; each concept gets its own "room"
+   in its own palette and type, so the work carries its identity.
+   ========================================================================== */
+
+.p-concepts button.shot { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 18px; overflow: hidden; }
+.p-concepts button.shot img { display: block; width: 100%; height: auto; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.p-concepts button.shot:hover img, .p-concepts button.shot:focus-visible img { transform: scale(1.015); }
+.p-concepts button.shot:focus-visible { outline: 2px solid var(--b-orange); outline-offset: 4px; }
+
+/* ---------- A concept room ---------- */
+.cx-room { --cx-bg: #0A0C0B; --cx-accent: #C8F135; --cx-ink: #ECEEE6; --cx-dim: #8E948D; --cx-line: #262A27; --cx-font: "JetBrains Mono", ui-monospace, monospace;
+  background: var(--cx-bg); color: var(--cx-ink); border-radius: clamp(36px, 5vw, 80px); margin: clamp(8px, 2vw, 32px) clamp(0px, 1.6vw, 28px) clamp(48px, 6vw, 96px);
+  padding: clamp(56px, 7vw, 112px) 0 clamp(64px, 8vw, 128px);
+  background-image: radial-gradient(circle, #1E221F 1.1px, transparent 1.2px); background-size: 28px 28px; }
+
+.cx-head { display: grid; grid-template-columns: auto 1fr; gap: 6px clamp(20px, 2.4vw, 36px); align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
+.cx-no { grid-row: 1 / 3; font: 800 clamp(72px, 9vw, 150px)/.8 var(--cx-font); color: var(--cx-accent); letter-spacing: -.06em; }
+.mg.bold .cx-room h2 { font: 800 clamp(40px, 5.6vw, 92px)/.92 var(--cx-font); letter-spacing: -.055em; color: var(--cx-ink); font-stretch: 100%; }
+.cx-kind { font: 500 15px/1.4 var(--cx-font); color: var(--cx-dim); letter-spacing: .02em; }
+
+.cx-key { margin: 0; }
+
+.cx-car-head { display: flex; justify-content: space-between; align-items: baseline; margin: clamp(48px, 6vw, 88px) 0 18px; padding-top: 16px; border-top: 1px solid var(--cx-line); }
+.mg.bold .cx-car-head h3 { font: 700 clamp(20px, 1.8vw, 26px)/1.1 var(--cx-font); color: var(--cx-ink); letter-spacing: -.02em; }
+.cx-car-head span { font: 500 14px var(--cx-font); color: var(--cx-dim); }
+.cx-car { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 20px); }
+.cx-car figure { margin: 0; }
+.cx-car button.shot { border-radius: 14px; }
+.cx-car figcaption { margin-top: 12px; font: 500 14px/1.4 var(--cx-font); color: var(--cx-dim); }
+.cx-car figcaption b { color: var(--cx-accent); font-weight: 700; margin-right: 6px; }
+
+.cx-pair { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); margin-top: clamp(56px, 7vw, 104px); align-items: start; }
+.cx-tall { grid-column: 1 / span 5; margin: 0; }
+.cx-tall figcaption { margin-top: 12px; font: 500 14px var(--cx-font); color: var(--cx-dim); }
+.cx-notes { grid-column: 7 / -1; position: sticky; top: calc(var(--header-h) + 32px); }
+.cx-big { font: 800 clamp(30px, 3.4vw, 54px)/1 var(--cx-font); letter-spacing: -.05em; color: var(--cx-ink); }
+.cx-notes dl { margin-top: clamp(28px, 3vw, 44px); border-top: 1px solid var(--cx-line); }
+.cx-notes dl div { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 4px var(--gap); padding: 18px 0; border-bottom: 1px solid var(--cx-line); }
+.cx-notes dt { font: 700 14px/1.5 var(--cx-font); color: var(--cx-accent); }
+.cx-notes dd { font-size: 16px; line-height: 1.6; color: #C9CDC5; }
+.cx-badge { display: inline-block; margin-top: 28px; padding: 10px 14px; font: 700 13px/1.3 var(--cx-font); letter-spacing: .04em; color: var(--cx-bg); background: var(--cx-accent); border-radius: 6px; }
+
+@media (max-width: 900px) {
+  .cx-car { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 74%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin-inline: calc(var(--pad) * -1); padding-inline: var(--pad); scroll-padding-inline: var(--pad); }
+  .cx-car li { scroll-snap-align: start; }
+  .cx-tall, .cx-notes { grid-column: 1 / -1; }
+  .cx-notes { position: static; margin-top: 36px; }
+}
+@media (max-width: 560px) {
+  .cx-room { margin-inline: 0; border-radius: 32px; }
+  .cx-head { grid-template-columns: 1fr; }
+  .cx-no { grid-row: auto; font-size: 64px; }
+  .cx-notes dl div { grid-template-columns: minmax(0, 1fr); }
+  .cx-car-head { flex-direction: column; gap: 4px; }
+}
+/* the lead line and the framed artwork hold their own sizes inside the Bold shell */
+.mg.bold .cx-notes .cx-big { font-size: clamp(30px, 3.4vw, 54px); line-height: 1; }
+.p-concepts .cx-room button.shot { outline: 1px solid var(--cx-line); outline-offset: -1px; }
+
+/* ---------- Easier inspection (refinement pass) ---------- */
+/* Desktop: slides two-up, so each is shown at roughly half the page width */
+.cx-car { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+.cx-car figcaption { font-size: 15px; }
+.cx-swipe { display: none; }
+
+/* Mobile: one whole slide at a time, snapping, with a position cue */
+@media (max-width: 900px) {
+  .cx-car { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 100%; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    margin-inline: 0; padding: 0; scroll-padding-inline: 0; scrollbar-width: none; }
+  .cx-car::-webkit-scrollbar { display: none; }
+  .cx-car li { scroll-snap-align: start; scroll-snap-stop: always; }
+  .cx-swipe { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; padding: 12px 14px; border: 1px solid var(--cx-line); border-radius: 12px; font: 700 14px/1.2 var(--cx-font); color: var(--cx-accent); }
+  .cx-dots { display: flex; gap: 6px; }
+  .cx-dots i { width: 8px; height: 8px; border-radius: 50%; background: #3A403B; }
+  .cx-dots i.on { background: var(--cx-accent); width: 22px; border-radius: 4px; }
+  .cx-swipe-n { color: var(--cx-ink); }
+}
+@media (max-width: 900px) { .cx-swipe-t, .cx-swipe-n { white-space: nowrap; } }
+
+
+/* ---------- Human in the Loop: separate dark artwork from the dark page ---------- */
+/* The warm light mount makes the edges of each black artwork unmistakable.
+   Padding is outside the image, so the original poster aspect ratios stay intact. */
+.p-concepts .cx-room.hitl button.shot {
+  padding: clamp(8px, 1.1vw, 16px);
+  background: #EAE7DE;
+  border: 1px solid #D5D0C4;
+  border-radius: 12px;
+  outline: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+}
+.p-concepts .cx-room.hitl button.shot img {
+  border-radius: 3px;
+}
+.p-concepts .cx-room.hitl button.shot:focus-visible {
+  outline: 2px solid var(--cx-accent);
+  outline-offset: 4px;
+}
+
+/* V2.5 sizing refinement — Concepts */
+.p-concepts .cx-room {
+  padding-block: clamp(44px, 5.5vw, 84px);
+  margin-bottom: clamp(40px, 5vw, 76px);
+}
+.p-concepts .cx-no {
+  font-size: clamp(64px, 7.5vw, 120px);
+}
+.mg.bold .cx-room h2 {
+  font-size: clamp(36px, 4.6vw, 76px);
+}
+.p-concepts .cx-head {
+  margin-bottom: clamp(26px, 3.2vw, 44px);
+}
+.p-concepts .cx-car-head {
+  margin-top: clamp(36px, 4.5vw, 64px);
+}
+.p-concepts .cx-pair {
+  margin-top: clamp(40px, 5vw, 76px);
+}
+.p-concepts .cx-tall button.shot img {
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+}
+@media (max-width: 760px) {
+  .p-concepts .cx-room { padding-block: 40px 48px; }
+  .p-concepts .cx-no { font-size: 64px; }
+  .mg.bold .cx-room h2 { font-size: clamp(32px, 8vw, 48px); }
+}
+
+
+
+/* SONIQ concept room — separate blue identity, scoped to Concept 02. */
+.soniq-room { --cx-bg:#101b31; --cx-accent:#8ebcff; --cx-ink:#f5f6fb; --cx-dim:#a9bddc; --cx-line:rgba(220,235,255,.2); background:#101b31; color:#f5f6fb; background-image:none; }
+.soniq-room .cx-no { color:#8ebcff; }
+.mg.bold .soniq-room h2 { color:#f5f6fb; }
+.soniq-room .cx-kind { color:#a9bddc; }
+.soniq-intro { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr); gap:clamp(24px,5vw,72px); align-items:end; margin:0 0 34px; }
+.soniq-lead { margin:0; font:800 clamp(32px,4vw,58px)/1.02 var(--cx-font); letter-spacing:-.05em; }
+.soniq-deck { margin:0; max-width:62ch; color:#d8e2f3; line-height:1.65; }
+.soniq-hero { margin:28px 0 42px; }
+.soniq-hero figcaption,.soniq-gallery figcaption { margin-top:10px; color:#a9bddc; font-size:14px; line-height:1.5; }
+.soniq-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(14px,2vw,24px); }
+.soniq-gallery figure { margin:0; min-width:0; }
+.soniq-room button.shot { border-radius:8px; }
+.soniq-room button.shot img { display:block; width:100%; height:auto; }
+.soniq-gallery img { aspect-ratio:3/4; object-fit:cover; }
+.soniq-gallery figcaption strong { color:#f5f6fb; }
+.soniq-notes { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px 42px; margin-top:52px; }
+.soniq-notes>div { border-top:1px solid rgba(255,255,255,.2); padding-top:14px; }
+.mg.bold .soniq-notes h3 { margin:0 0 10px; color:#8ebcff; font:700 14px/1.4 var(--cx-font); }
+.soniq-notes p { margin:0; max-width:58ch; color:#d8e2f3; line-height:1.65; }
+.soniq-disclosure { margin:22px 0 0; color:#a9bddc; font:500 11px/1.6 'IBM Plex Mono',monospace; letter-spacing:.04em; }
+@media(max-width:760px) {
+ .soniq-intro { grid-template-columns:1fr; }
+ .soniq-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 12px; }
+ .soniq-notes { grid-template-columns:1fr; gap:18px; }
+}
+
+
+/* V2.5 concept index cards: show the complete artwork, not a cropped slice */
+.p-concepts .concept-card .thumb { aspect-ratio: 4 / 3; display: grid; place-items: center; padding: 10px; background: #090a0d; }
+.p-concepts .concept-card .thumb img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.p-concepts .concept-card.soniq .thumb { background: #071c3c; }
+.p-concepts .concept-card.soniq .thumb img { object-fit: contain; object-position: center; }
+@media (max-width: 800px) { .p-concepts .concept-card .thumb { aspect-ratio: 4 / 3; padding: 8px; } }

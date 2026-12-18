@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jaffinshaikh.me/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://jaffinshaikh.me/seo-case-study.html</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://jaffinshaikh.me/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
+  <url><loc>https://jaffinshaikh.me/creative-communication.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jaffinshaikh.me/seo-case-study.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jaffinshaikh.me/ai-workflows.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jaffinshaikh.me/field-notes.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jaffinshaikh.me/concepts.html</loc><lastmod>2026-12-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jaffinshaikh.me/human-in-the-loop.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jaffinshaikh.me/soniq.html</loc><lastmod>2026-12-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jaffinshaikh.me/about.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jaffinshaikh.me/contact.html</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 </urlset>
