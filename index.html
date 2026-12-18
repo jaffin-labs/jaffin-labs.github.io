@@ -26,10 +26,10 @@
 <meta name="twitter:image" content="https://jaffinshaikh.me/assets/img/brand/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/editorial.css">
-<link rel="stylesheet" href="assets/css/monograph.css">
+<link rel="stylesheet" href="assets/css/bold.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Jaffin Shaikh","url":"https://jaffinshaikh.me/",
 "jobTitle":"Digital Marketing Executive","worksFor":{"@type":"Organization","name":"Plus 91 Design"},
@@ -38,8 +38,9 @@
 "knowsAbout":["Digital marketing","SEO","Social media management","Content strategy","Creative direction","Workflow automation","Semrush","WordPress"],
 "sameAs":["https://www.linkedin.com/in/jaffin-shaikh/"]}
 </script>
+<link rel="stylesheet" href="assets/css/quiet-bold.css">
 </head>
-<body class="mg">
+<body class="bold">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
@@ -49,86 +50,89 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="txt">Menu</span><span class="bars" aria-hidden="true"></span></button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <ul>
-        <li style="--i:0"><a href="creative-communication.html">Creative</a></li>
-        <li style="--i:1"><a href="seo-case-study.html">SEO</a></li>
-        <li style="--i:2"><a href="ai-workflows.html">AI Workflows</a></li>
-        <li style="--i:3"><a href="field-notes.html">Field Notes</a></li>
-        <li style="--i:4"><a href="concepts.html">Concepts</a></li>
-        <li style="--i:5"><a href="about.html">About</a></li>
-        <li style="--i:6"><a href="contact.html">Contact</a></li>
-      </ul>
+      <li style="--i:0"><a href="about.html">About</a></li>
+      <li style="--i:1"><a href="creative-communication.html">Creative</a></li>
+      <li style="--i:2"><a href="concepts.html">Concepts</a></li>
+      <li style="--i:3"><a href="seo-case-study.html">SEO</a></li>
+      <li style="--i:4"><a href="ai-workflows.html">AI Workflows</a></li>
+      <li style="--i:5"><a href="field-notes.html">Field Notes</a></li>
+      <li style="--i:6"><a href="contact.html">Contact</a></li>
+    </ul>
     </nav>
   </div>
   
 </header>
 <main id="main">
 
-<section class="mg-hero" aria-labelledby="hero-title">
-  <div class="mg-hero-text">
-    <h1 id="hero-title">I think in systems. <span class="l2">I create with purpose.</span></h1>
-    <div class="mg-hero-sub">
-      <p>Building meaningful digital experiences through marketing, visual communication and intelligent workflows.</p>
-      <p>I'm Jaffin, Digital Marketing Executive at Plus 91 Design, an exhibition design studio in Navi Mumbai. Open to new roles.</p>
+<section class="b-hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="b-hero-copy">
+      <h1 id="hero-title">I think in systems. <span class="l2">I create with purpose.</span></h1>
+      <div class="b-hero-sub">
+        <p>Building meaningful digital experiences through marketing, visual communication and intelligent workflows.</p>
+        <p>I'm Jaffin, Digital Marketing Executive at Plus 91 Design, an exhibition design studio in Navi Mumbai. Open to new roles.</p>
+        <div class="btns"><a class="btn" href="#work">See the work <span class="arr" aria-hidden="true">↓</span></a><a class="btn ghost" href="contact.html">Get in touch</a></div>
+      </div>
     </div>
-    <div class="btns"><a class="btn" href="#work">See the work <span class="arr" aria-hidden="true">↓</span></a><a class="btn ghost" href="contact.html">Get in touch</a></div>
-    <p class="mg-hero-cap">At beMatrix's first Academy in India, held in Mumbai with The Kanodia Company: observing and documenting. The display is the exhibitor's work.</p>
+    <!-- Portrait slot: the frame sets size and crop. To use another photo later, change only the img src, size and alt. -->
+    <figure class="b-portrait" style="--crop: 50% 45%">
+      <div class="frame"><img src="assets/img/field/observing-tkc-bematrix-1200.jpg" width="1200" height="1600" alt="Jaffin, seen from behind, photographing a lightbox display with a phone at the beMatrix Academy in Mumbai" fetchpriority="high" decoding="async"></div>
+      <figcaption>At beMatrix's first Academy in India, held in Mumbai with The Kanodia Company: observing and documenting. The display is the exhibitor's work.</figcaption>
+    </figure>
   </div>
-  <figure class="mg-hero-photo"><img src="assets/img/field/observing-tkc-bematrix-1200.jpg" width="1200" height="1600" alt="Jaffin, seen from behind, photographing a lightbox display with a phone at the beMatrix Academy in Mumbai" fetchpriority="high" decoding="async"></figure>
 </section>
 
-<section class="section" id="work" aria-labelledby="work-title">
+<section class="b-work" id="work" aria-labelledby="work-title">
   <div class="wrap">
-    <div class="sec-head"><span class="label">Selected work</span><h2 id="work-title">Real work, the evidence behind it, and what I notice along the way.</h2></div>
-    <div class="filters" role="group" aria-label="Filter work" data-filter-for="work-list">
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="marketing" aria-pressed="false">Marketing</button>
-      <button type="button" data-filter="creative" aria-pressed="false">Creative</button>
-      <button type="button" data-filter="technology" aria-pressed="false">Technology</button>
-      <button type="button" data-filter="field" aria-pressed="false">Field notes</button>
-      <button type="button" data-filter="concepts" aria-pressed="false">Concepts</button>
-      <span class="filter-count label" aria-live="polite"></span>
+    <div class="b-work-head">
+      <span class="b-label">Selected work</span>
+      <h2 id="work-title">Real work, the evidence behind it, and what I notice along the way.</h2>
+      <div class="filters" role="group" aria-label="Filter work" data-filter-for="work-list">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="marketing" aria-pressed="false">Marketing</button>
+        <button type="button" data-filter="creative" aria-pressed="false">Creative</button>
+        <button type="button" data-filter="technology" aria-pressed="false">Technology</button>
+        <button type="button" data-filter="field" aria-pressed="false">Field notes</button>
+        <span class="filter-count label" aria-live="polite"></span>
+      </div>
     </div>
-    <ol class="windex" id="work-list" role="list">
-      <li data-cat="creative marketing"><a href="creative-communication.html">
-        <span class="thumb"><img src="assets/img/creative/post-17-walked-into-800.webp" srcset="assets/img/creative/post-17-walked-into-800.webp 800w" sizes="220px" width="800" height="1000" alt="Post 17, Designed to be walked into" loading="lazy" decoding="async"></span>
-        <span><h3>Creative Communication</h3><span class="meta">Instagram and LinkedIn for Plus 91 Design</span></span>
-        <p>Season 1: a 36-post series I plan, brief, review and take through approval.</p>
-        <span class="go" aria-hidden="true">→</span>
+    <ol class="b-gallery" id="work-list" role="list">
+      <li class="g-creative" data-cat="creative marketing"><a href="creative-communication.html">
+        <div class="media"><img src="assets/img/creative/post-17-walked-into-800.webp" srcset="assets/img/creative/post-17-walked-into-800.webp 800w, assets/img/creative/post-17-walked-into-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 40vw" width="800" height="1000" alt="Post 17, Designed to be walked into" loading="lazy" decoding="async"></div>
+        <div class="txt"><h3>Creative Communication</h3><span class="meta">Instagram and LinkedIn for Plus 91 Design</span><p>Season 1: a 36-post series I plan, brief, review and take through approval.</p></div>
       </a></li>
-      <li data-cat="marketing"><a href="seo-case-study.html">
-        <span class="thumb"><img src="assets/img/seo/keyword-positions-800.webp" srcset="assets/img/seo/keyword-positions-800.webp 800w" sizes="220px" width="800" height="849" alt="Semrush keyword positions" loading="lazy" decoding="async"></span>
-        <span><h3>Digital Marketing &amp; SEO</h3><span class="meta">US booth-rental catalogue · 2024 – now</span></span>
-        <p>Writing the SEO and uploading 1,345 of 1,486 catalogue pages, with Semrush evidence.</p>
-        <span class="go" aria-hidden="true">→</span>
+      <li class="g-seo" data-cat="marketing"><a href="seo-case-study.html">
+        <div class="media"><img src="assets/img/seo/keyword-positions-800.webp" width="800" height="849" alt="Semrush keyword positions" loading="lazy" decoding="async"></div>
+        <div class="txt"><h3>Digital Marketing &amp; SEO</h3><span class="meta">US booth-rental catalogue · 2024 – now</span><p>Writing the SEO and uploading 1,345 of 1,486 catalogue pages, with Semrush evidence.</p></div>
       </a></li>
-      <li data-cat="technology"><a href="ai-workflows.html">
-        <span class="thumb"><img src="assets/img/workflow/kset-dashboard-800.webp" srcset="assets/img/workflow/kset-dashboard-800.webp 800w" sizes="220px" width="800" height="388" alt="K Set pipeline dashboard" loading="lazy" decoding="async"></span>
-        <span><h3>AI &amp; Workflow Automation</h3><span class="meta">Claude skills, scripts, dashboards</span></span>
-        <p>The system behind the catalogue work, with a person approving every release.</p>
-        <span class="go" aria-hidden="true">→</span>
+      <li class="g-field" data-cat="field"><a href="field-notes.html">
+        <div class="media"><img src="assets/img/field/bematrix-academy-group-1600.jpg" width="1600" height="1200" alt="Group photo including the Plus 91 Design team at the beMatrix Academy in Mumbai" loading="lazy" decoding="async" style="object-position: 52% 50%"></div>
+        <div class="txt"><h3>Field Notes</h3><span class="meta">Exhibitions and industry visits</span><p>What I notice when I step away from the screen and into the industry.</p></div>
       </a></li>
-      <li data-cat="field"><a href="field-notes.html">
-        <span class="thumb"><img src="assets/img/field/bematrix-academy-group-1600.jpg" width="1600" height="1200" alt="Group photo including the Plus 91 Design team at the beMatrix Academy in Mumbai" loading="lazy" decoding="async" style="object-position: center"></span>
-        <span><h3>Field Notes</h3><span class="meta">Exhibitions and industry visits</span></span>
-        <p>What I notice when I step away from the screen and into the industry.</p>
-        <span class="go" aria-hidden="true">→</span>
-      </a></li>
-      <li data-cat="concepts creative"><a href="concepts.html">
-        <span class="thumb"><img src="assets/img/concepts/the-other-half-post-01-540.webp" width="540" height="675" alt="The other half, post 01: a split circle above the headline Treatment is more than a prescription" loading="lazy" decoding="async" style="object-position: center 12%"></span>
-        <span><h3>The other half</h3><span class="meta">Independent concept · AI-assisted</span></span>
-        <p>A healthcare communication campaign concept: brief, visual system and the first LinkedIn post.</p>
-        <span class="go" aria-hidden="true">→</span>
+      <li class="g-ai" data-cat="technology"><a href="ai-workflows.html">
+        <div class="media"><img src="assets/img/workflow/kset-dashboard-800.webp" srcset="assets/img/workflow/kset-dashboard-800.webp 800w, assets/img/workflow/kset-dashboard-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 56vw" width="1600" height="777" alt="K Set pipeline dashboard" loading="lazy" decoding="async"></div>
+        <div class="txt"><h3>AI &amp; Workflow Automation</h3><span class="meta">Claude skills, scripts, dashboards</span><p>The system behind the catalogue work, with a person approving every release.</p></div>
       </a></li>
     </ol>
   </div>
 </section>
 
-<section class="section on-ink evidence" aria-labelledby="ev-title">
-  <div class="wrap grid">
-    <div class="lead">
-      <h2 id="ev-title">Search visibility, measured honestly.</h2>
-      <p>Whole-site Semrush figures for the US catalogue I publish and optimise. They show the context of my work, not a claim that I caused every change.</p>
-    </div>
+<section class="b-cap" aria-labelledby="cap-title">
+  <div class="wrap">
+    <h2 id="cap-title" class="b-label">What I bring</h2>
+    <ul role="list">
+      <li><b>Marketing</b><span>SEO writing and catalogue publishing, social media, content planning</span></li>
+      <li><b>Creative</b><span>Creative direction, briefing, visual quality checks, video editing since my teens</span></li>
+      <li><b>Systems</b><span>Claude skills, Python checks, dashboards, written procedures</span></li>
+    </ul>
+    <p class="tools b-data">Tools: WordPress, Semrush, Claude, Google Sheets and Docs, CapCut, Filmora</p>
+  </div>
+</section>
+
+<section class="b-evidence" aria-labelledby="ev-title">
+  <div class="wrap">
+    <h2 id="ev-title">Search visibility, measured honestly.</h2>
+    <p class="lead">Whole-site Semrush figures for the US catalogue I publish and optimise. They show the context of my work, not a claim that I caused every change.</p>
     <div class="nums">
       <div class="n"><b data-count="250">250</b><p>keywords in Google's top 3, up from 42</p></div>
       <div class="n"><b data-count="4167">4,167</b><p>organic keywords, up from 3,494</p></div>
@@ -138,23 +142,23 @@
   </div>
 </section>
 
-<section class="section mg-fn" aria-labelledby="fn-title">
-  <div class="wrap grid">
-    <span class="label">Field notes</span>
-    <h2 id="fn-title">Looking beyond the screen.</h2>
-    <div class="fn-body">
+<section class="b-fn" aria-labelledby="fn-title">
+  <div class="wrap">
+    <figure><div class="frame"><img src="assets/img/field/modular-frames-panels-800.webp" srcset="assets/img/field/modular-frames-panels-800.webp 800w, assets/img/field/modular-frames-panels-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" width="1600" height="2134" alt="Free-standing modular aluminium frames fitted with wood-finish and plain panels" loading="lazy" decoding="async"></div><figcaption>Modular frames with panel finishes, on show at the beMatrix Academy in Mumbai.</figcaption></figure>
+    <div class="text">
+      <span class="b-label">Field notes</span>
+      <h2 id="fn-title">Looking beyond the screen.</h2>
       <p>I work in digital marketing, but my curiosity extends beyond the screen. Exhibitions and workshops show me how brands connect with people in real spaces.</p>
       <a class="btn" href="field-notes.html">Read field notes <span class="arr" aria-hidden="true">→</span></a>
     </div>
-    <figure><img src="assets/img/field/modular-frames-panels-800.webp" srcset="assets/img/field/modular-frames-panels-800.webp 800w, assets/img/field/modular-frames-panels-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 40vw" width="1600" height="2134" alt="Free-standing modular aluminium frames fitted with wood-finish and plain panels" loading="lazy" decoding="async"><figcaption>Modular frames with panel finishes, on show at the beMatrix Academy in Mumbai.</figcaption></figure>
   </div>
 </section>
 
-<section class="section cta" aria-labelledby="cta-title">
-  <div class="wrap grid">
-    <div class="cta-text"><h2 id="cta-title">Have a role or a project in mind?</h2></div>
-    <div class="cta-side">
-      <a class="mail link" href="mailto:jaffin99@gmail.com">jaffin99@gmail.com</a>
+<section class="b-cta" aria-labelledby="cta-title">
+  <div class="wrap">
+    <h2 id="cta-title">Have a role or a project in mind?</h2>
+    <div class="side">
+      <a class="mail" href="mailto:jaffin99@gmail.com">jaffin99@gmail.com</a>
       <div class="btns">
         <a class="btn" href="contact.html">Get in touch <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn ghost" href="https://www.linkedin.com/in/jaffin-shaikh/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -175,12 +179,12 @@
       <h2>Pages</h2>
       <ul>
           <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="creative-communication.html">Creative</a></li>
+          <li><a href="concepts.html">Concepts</a></li>
           <li><a href="seo-case-study.html">SEO</a></li>
           <li><a href="ai-workflows.html">AI Workflows</a></li>
           <li><a href="field-notes.html">Field Notes</a></li>
-          <li><a href="concepts.html">Concepts</a></li>
-          <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
