@@ -224,7 +224,7 @@
 
 /* V2.5 typography scale + concept-card image-fit refinement */
 /* Bring oversized display type down while preserving the existing hierarchy. */
-.bold .b-hero h1 { font-size: clamp(42px, 6.2vw, 98px) !important; }
+.bold .b-hero h1 { font-size: clamp(42px, 5.2vw, 82px) !important; }
 .bold .b-work-head h2,
 .bold .b-evidence h2 { font-size: clamp(30px, 3.5vw, 52px) !important; }
 .bold .b-fn h2 { font-size: clamp(36px, 4.8vw, 72px) !important; }
